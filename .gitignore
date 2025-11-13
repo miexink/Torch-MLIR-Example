@@ -1,0 +1,10 @@
+# Ignore Python venvs
+torchmlir-venv/
+torchmlir-311-venv/
+
+# Ignore build artifacts if necessary
+build_artifacts/
+
+# macOS junk
+.DS_Store
+
